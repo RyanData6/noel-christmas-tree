@@ -43,6 +43,13 @@
 /_offline_build/_prepare_public.py
 /_offline_build/_verify_public.py
 /_offline_build/_commit.sh
+/_offline_build/_desktop_ui.ps1
+/_offline_build/_capture_desktop.ps1
+/_offline_build/_focus_desktop.ps1
+/_offline_build/_find_blue_button.py
+/_offline_build/_click.ps1
+/_offline_build/_desktop_top.png
+/_offline_build/_desktop_shot.png
 /_offline_build/record_douyin.mjs
 /_offline_build/preview_cams.mjs
 /_offline_build/_keepsake_overlay_snippet.mjs
