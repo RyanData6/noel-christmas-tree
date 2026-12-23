@@ -49,6 +49,9 @@
 /_offline_build/_find_blue_button.py
 /_offline_build/_click.ps1
 /_offline_build/_desktop_top.png
+/_offline_build/_find_publish.py
+/_offline_build/_click_debug.ps1
+/_offline_build/_create_public_repo.py
 /_offline_build/_desktop_shot.png
 /_offline_build/record_douyin.mjs
 /_offline_build/preview_cams.mjs
