@@ -1,0 +1,18 @@
+Keepsake 3D models used in this Christmas gift scene.
+
+Mint.gg CC0 1.0 models (public domain, no attribution required):
+- teddy.glb: Christmas Teddy Bear
+- penguin.glb: Christmas Penguin Figurine
+- bunny.glb: Plush Bunny Toy
+- fox.glb: Cartoon Fox
+- reindeer.glb: Christmas Reindeer
+- snowbear.glb: Plush Teddy Bear White
+- envelope.glb: Paper Envelope
+- card.glb: Christmas Card
+
+Kenney Holiday Kit presents, CC0 1.0:
+- present-a-cube / rectangle / round
+- present-b-cube / rectangle / round
+Textures/colormap.png packed into the .packed.glb files for offline loading.
+
+Fireworks trails follow the MIT-licensed spark/trail approach from cmillsap/Fireworks, rewritten for this scene with a lower launch cadence.

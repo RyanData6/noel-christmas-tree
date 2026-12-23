@@ -1,0 +1,55 @@
+# Personal photos and the local gift copy that still contains them
+/*.jpg
+!/tree-source.jpg
+/index.personal.html
+/photo*.jpg
+
+# Recordings, archives, and phone screenshots
+*.mp4
+*.wav
+*.zip
+*-phone.png
+/圣诞树-抖音成片.mp4
+
+# Local development leftovers
+/_local/
+/index-prev.html
+/index-thirdparty.html
+/index.star-upright-backup.html
+/gesture-christmas-tree.html
+/christmas-tree-final.zip
+/reference/
+/images/
+/assets/candidates/
+/assets/christmas-tree.grab3d.glb
+/assets/christmas-tree.blender-cone.glb
+/assets/christmas-tree.star-upright-backup.glb
+/assets/christmas-tree.unique.glb
+/blender/*.blend1
+/blender/inspect_realistic_tree.py
+/blender/prepare_realistic_tree.py
+/blender/render_candidate_trees.py
+/blender/render_compare_trees.py
+/blender/*preview*.png
+/blender/spray-crops-preview.png
+/_offline_build/node_modules/
+/_offline_build/app-bundle.js
+/_offline_build/_douyin_*/
+/_offline_build/_cam_*/
+/_offline_build/_inspect_publish.py
+/_offline_build/_list_repos.py
+/_offline_build/_scan_privacy.py
+/_offline_build/_scan_paths.py
+/_offline_build/_prepare_public.py
+/_offline_build/_verify_public.py
+/_offline_build/record_douyin.mjs
+/_offline_build/preview_cams.mjs
+/_offline_build/_keepsake_overlay_snippet.mjs
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.log
