@@ -42,6 +42,7 @@
 /_offline_build/_scan_paths.py
 /_offline_build/_prepare_public.py
 /_offline_build/_verify_public.py
+/_offline_build/_commit.sh
 /_offline_build/record_douyin.mjs
 /_offline_build/preview_cams.mjs
 /_offline_build/_keepsake_overlay_snippet.mjs
